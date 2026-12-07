@@ -7,21 +7,21 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        ink: '#0A0E1A',
-        navy: '#12203E',
+        ink: '#0E1726',
+        navy: '#16233B',
         graphite: '#1E293B',
-        accent: '#EA580C',
-        'accent-dark': '#C2410C',
+        accent: '#E4570F',
+        'accent-dark': '#C2470A',
         'accent-soft': '#FFF7ED',
         gold: '#B45309',
         muted: '#64748B',
-        soft: '#F7F5F1',
-        line: '#E5E1DA',
-        cream: '#FBFAF7',
+        soft: '#F4F6F8',
+        line: '#E3E7EC',
+        cream: '#FAFBFC',
       },
       fontFamily: {
         sans: ['var(--font-manrope)', 'system-ui', 'sans-serif'],
-        display: ['var(--font-fraunces)', 'Georgia', 'serif'],
+        display: ['var(--font-archivo)', 'Arial', 'sans-serif'],
       },
       fontSize: {
         'hero': ['clamp(42px, 7.5vw, 88px)', { lineHeight: '1.02', letterSpacing: '-0.03em' }],
