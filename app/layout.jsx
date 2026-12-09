@@ -1,4 +1,4 @@
-import { Manrope, Fraunces } from 'next/font/google';
+import { Manrope, Archivo } from 'next/font/google';
 import { Analytics } from '@vercel/analytics/next';
 import './globals.css';
 import Navbar from '@/components/Navbar';
@@ -11,11 +11,10 @@ const manrope = Manrope({
   display: 'swap',
 });
 
-const fraunces = Fraunces({
+const archivo = Archivo({
   subsets: ['latin'],
-  weight: ['300', '400', '500', '600', '700'],
-  style: ['normal', 'italic'],
-  variable: '--font-fraunces',
+  weight: ['500', '600', '700', '800'],
+  variable: '--font-archivo',
   display: 'swap',
 });
 
@@ -24,11 +23,11 @@ const SITE_URL = 'https://surfacebeton.fr';
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'SurfaceBéton — Résine époxy, polyuréthane & Cool Roof en Île-de-France',
+    default: 'SurfaceBéton — Sols résine et étanchéité pour professionnels en Île-de-France',
     template: '%s | SurfaceBéton',
   },
   description:
-    "Spécialiste des revêtements de sols en résine époxy et polyuréthane, sols décoratifs, étanchéité liquide et revêtement thermo-réflectif ThermicRoof à l'aérogel de silice. Devis gratuit sous 48h en Île-de-France.",
+    "Sols résine époxy et polyuréthane, étanchéité liquide et revêtement ThermicRoof pour entrepôts, ateliers, parkings et toitures en Île-de-France. Visite technique et devis gratuit sous 48 h.",
   keywords: [
     'résine époxy',
     'sol résine',
@@ -95,7 +94,7 @@ export const metadata = {
 };
 
 export const viewport = {
-  themeColor: '#0A0E1A',
+  themeColor: '#FFFFFF',
   width: 'device-width',
   initialScale: 1,
 };
@@ -107,7 +106,6 @@ const jsonLd = {
   name: 'SurfaceBéton',
   image: `${SITE_URL}/hero.jpg`,
   url: SITE_URL,
-  telephone: '+33663675254',
   email: 'surfacebeton@icloud.com',
   priceRange: '€€',
   description:
@@ -151,7 +149,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="fr" className={`${manrope.variable} ${fraunces.variable}`}>
+    <html lang="fr" className={`${manrope.variable} ${archivo.variable}`}>
       <head>
         <script
           type="application/ld+json"

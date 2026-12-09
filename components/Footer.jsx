@@ -8,8 +8,7 @@ export default function Footer() {
         <div className="md:col-span-1">
           <Logo variant="light" />
           <p className="text-white/55 text-sm leading-relaxed mt-5 max-w-xs">
-            Applicateurs certifiés en revêtements de sols en résine et peinture thermique.
-            Île-de-France.
+            Sols résine, étanchéité liquide et revêtement ThermicRoof pour les professionnels et les particuliers en Île-de-France.
           </p>
         </div>
 
@@ -30,7 +29,7 @@ export default function Footer() {
             <li><Link href="/realisations" className="hover:text-accent transition-colors">Réalisations</Link></li>
             <li><Link href="/distribution" className="hover:text-accent transition-colors">Peinture Thermique</Link></li>
             <li><Link href="/a-propos" className="hover:text-accent transition-colors">À propos</Link></li>
-            <li><Link href="/contact" className="hover:text-accent transition-colors">Contact</Link></li>
+            <li><Link href="/contact" className="hover:text-accent transition-colors">Demander un devis</Link></li>
             <li>
               <a href="https://crealeads.fr" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors">
                 Marketing Digital ↗
@@ -42,11 +41,6 @@ export default function Footer() {
         <div>
           <h4 className="font-display text-white text-[15px] mb-5">Contact</h4>
           <ul className="space-y-3 text-white/60 text-sm">
-            <li>
-              <a href="tel:+33663675254" className="hover:text-accent transition-colors">
-                06 63 67 52 54
-              </a>
-            </li>
             <li>
               <a href="mailto:surfacebeton@icloud.com" className="hover:text-accent transition-colors">
                 surfacebeton@icloud.com

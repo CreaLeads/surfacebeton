@@ -9,8 +9,7 @@ const links = [
   { href: '/realisations', label: 'Réalisations' },
   { href: '/distribution', label: 'ThermicRoof' },
   { href: '/a-propos', label: 'À propos' },
-  { href: '/contact', label: 'Contact' },
-];
+  ];
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -52,9 +51,9 @@ export default function Navbar() {
 
         <Link
           href="/contact"
-          className="hidden lg:inline-flex bg-ink text-white text-[13px] font-semibold px-5 py-2.5 rounded-md hover:bg-accent transition-all"
+          className="hidden lg:inline-flex bg-accent text-white text-[13px] font-semibold px-5 py-2.5 rounded-md hover:bg-accent-dark transition-all"
         >
-          Devis gratuit
+          Demander un devis
         </Link>
 
         <button

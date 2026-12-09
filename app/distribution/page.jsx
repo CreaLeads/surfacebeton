@@ -158,7 +158,7 @@ export default function DistributionPage() {
               <strong className="text-ink">L'hiver</strong>, le revêtement limite les déperditions
               et garde la chaleur à l'intérieur. Une même barrière, active toute l'année.
             </p>
-            <Link href="/contact?solution=ThermicRoof" className="btn-primary">
+            <Link href="/contact?type=Toiture" className="btn-primary">
               Étude thermique gratuite →
             </Link>
           </div>
@@ -265,12 +265,9 @@ export default function DistributionPage() {
             sans engagement.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
-            <Link href="/contact?solution=ThermicRoof" className="inline-flex bg-accent text-white font-semibold px-9 py-4 rounded-md animate-pulse-subtle">
+            <Link href="/contact?type=Toiture" className="inline-flex bg-accent text-white font-semibold px-9 py-4 rounded-md animate-pulse-subtle">
               Étude thermique gratuite →
             </Link>
-            <a href="tel:+33663675254" className="inline-flex border border-white/70 text-white font-semibold px-9 py-4 rounded-md hover:bg-white hover:text-ink transition-all">
-              06 63 67 52 54
-            </a>
           </div>
           <p className="text-white/40 text-[11px] uppercase tracking-[0.2em] mt-10">
             Édition 2026 · Caractéristiques mesurées selon normes ASTM et EN ISO
